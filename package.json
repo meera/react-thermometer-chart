@@ -1,6 +1,6 @@
 {
   "name": "react-thermometer-chart",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Thermometer Chart for ReactJS",
   "main": "dist/index.js",
   "scripts": {
@@ -17,21 +17,23 @@
   "author": "Meera Datey",
   "license": "ISC",
   "peerDependencies": {
-    "react": "^16.9.0"
+    "react": "^16.9.0 || ^17.0.0 || ^18.0.0",
+    "react-dom": "^16.9.0 || ^17.0.0 || ^18.0.0"
   },
   "devDependencies": {
-    "@babel/cli": "^7.6.0",
-    "@babel/core": "^7.15.0",
-    "@babel/preset-env": "^7.15.0",
-    "@babel/preset-react": "^7.0.0",
-    "react": "^16.9.0"
+    "@babel/cli": "^7.20.0",
+    "@babel/core": "^7.20.0",
+    "@babel/preset-env": "^7.20.0",
+    "@babel/preset-react": "^7.18.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
   },
   "files": [
     "dist/*"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/meera/react-thermometer-chart"
+    "url": "https://github.com/tkamin72/react-thermometer-chart"
   },
   "dependencies": {
     "uuid": "^8.3.2"
